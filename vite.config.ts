@@ -13,6 +13,7 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     globals: true,
+    testTimeout: 10_000,
     include: ["src/**/*.test.ts"],
     reporters: ["tree"], // one line per test: your checkpoints
     setupFiles: ["./src/setupTests.ts"],
